@@ -146,9 +146,7 @@ review noted the following for anyone reproducing the work:
 
 ## Citation
 
-If you use this code, please cite the ALERT study and the archived release
-(Zenodo DOI to be added once minted). See `Authors.docx` for the full author and
-study-team list; lead author: Joseph Akuze.
+If you use this code, please cite: Akuze, J., Alsina, M. del R., Straneo, M., Sun, S., Annerstedt, K., Waiswa, P., ALERT study team, & Hanson, C. (2026). ALERT stepped-wedge trial in Benin, Malawi, Tanzania and Uganda — full Stata pipeline (data cleaning, analysis and meta-analysis) (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.20671445
 
 ## License
 
