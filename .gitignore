@@ -1,0 +1,18 @@
+# Data — never publish individual-level participant data
+*.dta
+*.csv
+*.xlsx
+*.xls
+
+# Stata / output artefacts
+*.gph
+*.log
+*.smcl
+*.stpr
+
+# Office lock / temp files
+~$*
+
+# OS files
+.DS_Store
+Thumbs.db
